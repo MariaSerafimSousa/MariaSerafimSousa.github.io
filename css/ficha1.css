@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    text-align: center;
+    background-color: #2C3E50;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: white;
+    border-bottom: 2px solid #000;
+}
+
+header nav ul li {
+    display: inline;
+    padding: 20px;
+}
+
+header nav ul li a:hover {
+    color: #85CBAC;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+main h2 {
+    color: #85CBAC;
+}
+
+main ul li {
+    padding-left: 20px;
+    font: size 25px;
+}
+
+main th,
+td {
+    border: 1px solid #DFDFDF;
+    text-align: left;
+    padding: 10px;
+    font-size: 15px;
+
+}
+
+main table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+body main hr {
+    border: 2px solid #85CBAC;
+    margin-bottom: 25px;
+}
+
+html {
+    background-color: #F4F7F9;
+}
+
+img {
+    padding-left: 0;
+    margin: 10px auto;
+    display: block;
+    width: 200px;
+    height: 200px;
+    border: 5px solid #1ABC9C;
+    border-radius: 50%;
+    box-sizing: border-box
+}
+
+table thead {
+    color: white;
+    background-color: #2980B9;
+    font: size 25px;
+}
+
+p {
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font: size 25px;
+}
+
+#Experiencias p {
+    padding-left: 25px;
+    list-style-type: none;
+    font: size 20px;
+}
+
+#Glossario dl dt {
+    padding-left: 10px;
+    list-style-type: none;
+
+}
+
+#Glossario dl dd {
+    padding-left: 25px;
+    list-style-type: none;
+}
+
+h3 {
+    padding-left: 10px;
+    color: #2980B9;
+
+}
+
+footer a {
+    padding: 20px;
+    font: size 15px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    background-color: #2C3E50;
+    padding: 20px;
+    color: white;
+}
